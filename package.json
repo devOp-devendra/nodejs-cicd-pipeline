@@ -1,12 +1,13 @@
 {
   "name": "nodejs-cicd-pipeline",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Node.js application with GitHub Actions CI/CD",
+  "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node app.js",
+    "test": "node --test"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": ["nodejs", "docker", "github-actions", "cicd"],
+  "author": "Devendra",
   "license": "ISC"
 }
